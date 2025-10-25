@@ -1,3 +1,8 @@
-altair
-pandas
 streamlit
+langchain
+langchain-groq
+langchain-huggingface
+langchain-community
+faiss-cpu
+pypdf
+python-dotenv
